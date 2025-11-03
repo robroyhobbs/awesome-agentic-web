@@ -104,6 +104,7 @@
 * **CAMEL** — <https://github.com/lightaime/camel> — Cooperative role-play agents for task-solving via dialog.
 * **OpenDevin (Open Agents)** — <https://github.com/OpenDevin/OpenDevin> — Dev-oriented autonomous coding agents in a controlled OS-like environment.
 * **BabyAGI** — <https://github.com/yoheinakajima/babyagi> — Minimal autonomous task-loop scaffold (generate-prioritize-execute).
+* **AIGNE Framework** - <https://github.com/AIGNE-io/aigne-framework> - Functional, Type-script-first agent platform w/ modular workflows.
 
 ## Libraries
 
